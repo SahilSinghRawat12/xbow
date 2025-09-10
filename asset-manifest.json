@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.css": "/xbow/static/css/main.a06e39f4.css",
+    "main.js": "/xbow/static/js/main.a04a1d27.js",
+    "static/js/453.90546179.chunk.js": "/xbow/static/js/453.90546179.chunk.js",
+    "static/media/logo.png": "/xbow/static/media/logo.047cd064115ec5f31b9e.png",
+    "static/media/someImage.png": "/xbow/static/media/someImage.e5df38f7b013767ca771.png",
+    "static/media/schedule.png": "/xbow/static/media/schedule.57013159dfb31c0926f4.png",
+    "index.html": "/xbow/index.html",
+    "main.a06e39f4.css.map": "/xbow/static/css/main.a06e39f4.css.map",
+    "main.a04a1d27.js.map": "/xbow/static/js/main.a04a1d27.js.map",
+    "453.90546179.chunk.js.map": "/xbow/static/js/453.90546179.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a06e39f4.css",
+    "static/js/main.a04a1d27.js"
+  ]
+}
